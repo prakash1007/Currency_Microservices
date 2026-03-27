@@ -1,0 +1,10 @@
+Currency conversion
+http://localhost:8100/currency-conversion/from/USD/to/INR/quantity/10
+
+
+Currency Exchange
+http://localhost:8000/currency-exchange/from/USD/to/INR
+http://localhost:8100/currency-conversion/from/{from}/to/{to}/quantity/{quantity}
+
+Eureka
+http://localhost:8761/
