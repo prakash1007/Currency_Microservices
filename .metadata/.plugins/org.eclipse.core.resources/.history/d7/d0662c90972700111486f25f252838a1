@@ -1,5 +1,0 @@
-package com.prakash.microservices.currency_exchange_service;
-
-public class CurrencyExchangeRepository {
-
-}

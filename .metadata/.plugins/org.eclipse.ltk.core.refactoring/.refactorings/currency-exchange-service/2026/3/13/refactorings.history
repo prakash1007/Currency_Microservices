@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Rename resource &apos;currency-exchange-service/src/main/resources/untitled&apos; to &apos;data.sql&apos;" description="Rename resource &apos;untitled&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/untitled" name="data.sql" stamp="1774366389349" updateReferences="true"/>
-</session>
